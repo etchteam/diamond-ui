@@ -5,7 +5,7 @@
     "start": "vite"
   },
   "devDependencies": {
-    "vite": "^5.0.10"
+    "vite": "^6.4.5"
   },
   "dependencies": {
     "@etchteam/diamond-ui": "file:.."
